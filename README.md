@@ -119,3 +119,4 @@ Save the preset from the main window, then copy the preset file and any referenc
 Vmix is a product of StudioCoast Pty Ltd. Windows, DirectX, and NDI are trademarks of their respective owners. Feature availability differs between Vmix editions, so check the edition comparison before relying on a specific input type or workflow.
 
 <!-- m:9c9a106540 -->
+
